@@ -1,0 +1,56 @@
+@import url("https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #0a0a0a;
+  --color-surface: #0f0f0f;
+  --color-surface-2: #111111;
+  --color-border: #1a1a1a;
+  --color-border-2: #2a2a2a;
+  --color-text: #e8e4df;
+  --color-muted: #666666;
+  --color-muted-2: #555555;
+  --color-muted-3: #444444;
+  --color-muted-4: #333333;
+  --color-accent: #d4a574;
+  --color-accent-hover: #c49564;
+
+  --color-type-travel: #3b82f6;
+  --color-type-food: #f59e0b;
+  --color-type-adventure: #ef4444;
+  --color-type-culture: #8b5cf6;
+  --color-type-party: #ec4899;
+  --color-type-wellness: #10b981;
+  --color-type-home: #6b7280;
+  --color-type-logistics: #6b7280;
+
+  --color-user-jack: #3b82f6;
+  --color-user-kaylyn: #ec4899;
+  --color-user-julia: #8b5cf6;
+  --color-user-thor: #ef4444;
+  --color-user-lucas: #10b981;
+
+  --font-serif: "Instrument Serif", Georgia, serif;
+  --font-sans: "DM Sans", system-ui, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
